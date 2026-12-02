@@ -106,6 +106,14 @@ set_variable = {
 	var = CAS.var_extra_negative_risk_coup
 	value = 0
 }
+set_variable = {
+	var = CAS.var_coup_strength_level
+	value = 0
+}
+set_variable = {
+	var = CAS.var_coup_countermeasures_prepared
+	value = 0
+}
 activate_mission = CAS_nazis_scheming_mission
 CAS_nazi_anger_calculation_effect = yes
 

@@ -367,6 +367,12 @@ CAS_nazi_coup_trigger_mission_effect = {
 
 
 CAS_nazi_anger_calculation_effect = {
+	CAS_nazi_rebel_pre_math_setup_effect = yes
+	CAS_nazi_rebel_math_effect = yes
+	CAS_nazi_rebel_post_math_consequences_effect = yes
+}
+
+CAS_nazi_rebel_pre_math_setup_effect = {
 	set_variable = {
 		var = CAS.var_nazi_rebellion_indicator_prev
 		value = CAS.var_nazi_rebellion_indicator
@@ -479,6 +485,9 @@ CAS_nazi_anger_calculation_effect = {
 			}
 		}
 	}
+}
+
+CAS_nazi_rebel_math_effect = {
 	add_to_variable = {
 		var = CAS.var_nazi_rebellion_indicator
 		value = CAS.var_nazi_satisfaction_rebellion_level
@@ -503,7 +512,8 @@ CAS_nazi_anger_calculation_effect = {
 		var = CAS.var_nazi_rebellion_indicator
 		min = 0
 	}
-	
+}
+CAS_nazi_rebel_post_math_consequences_effect = {
 	if = {
 		limit = {
 			check_variable = { var_nazi_rebellion_indicator = 0 }
@@ -565,6 +575,8 @@ CAS_nazi_anger_calculation_effect = {
 		hidden_effect = { country_event = cascadia_rework.7 }
 	}
 }
+
+
 
 CAS_alt_right_takeover_effect = {
 	add_threat = 6

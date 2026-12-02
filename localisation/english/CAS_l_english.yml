@@ -301,7 +301,7 @@
  
  # Decisions
  CAS_nazi_influence_decision_category:0 "The Alt-Right Conspiracy"
- CAS_nazi_influence_decision_category_desc:0 "To aid in our war of independence and the fight against Bolshevism, we were forced to make a deal with the devil.\n\nCurrent influence of the Nazi Militias: [CAS_NAZI_INFL_SCRLOC] \n\nCurrent happiness of the Nazi Militias: [CAS_NAZI_STSF_SCRLOC] \n\n\nCoup Risk Level: [CAS_NAZI_COUPLVL_SCRLOC]"
+ CAS_nazi_influence_decision_category_desc:0 "To aid in our war of independence and the fight against Bolshevism, we were forced to make a deal with the devil.\n\nCurrent influence of the Nazi Militias: [CAS_NAZI_INFL_SCRLOC] \n\nCurrent happiness of the Nazi Militias: [CAS_NAZI_STSF_SCRLOC] \n\n\nCoup Risk Level: [CAS_NAZI_COUPLVL_SCRLOC] [CAS_COUP_STRENGTH_SCRLOC] [CAS_COUP_COUNTER_SCRLOC] [CAS_WILL_SUCCEED_SCRLOC]"
  CAS_nazi_purge_decision:0 "Purge the Alt-Right"
  CAS_nazis_scheming_mission:0 "Alt-Right Agitation Grows"
  CAS_big_city_recruitment:0 "Recruit Center-Left Militias in [FROM.GetName]"
@@ -336,6 +336,13 @@
  CAS_nazis_mil_inf_2:0 "§YModerate ([?CAS.var_nazi_rebellion_indicator]).§!"
  CAS_nazis_mil_inf_1:0 "§GLow ([?CAS.var_nazi_rebellion_indicator]).§!"
  CAS_nazis_mil_inf_0:0 "§CVery Low ([?CAS.var_nazi_rebellion_indicator]).§!"
+ 
+ CAS_coup_strength_indic_loc:0 "\n\n§RCoup Strength: [?CAS.var_coup_strength_level]§!"
+ CAS_coup_counterstrength_loc:0 "\n§GCounter-Measures Prepared: [?CAS.var_coup_countermeasures_prepared]§!"
+ CAS_coup_success_indic_loc:0 "\n\n[CAS_WILL_SUCCEED_DETERMINE_SCRLOC]"
+ CAS_coup_will_succeed_loc:0 "Due to the current §YStrength Level ([?CAS.var_coup_strength_level])§! of the planned coup and the number of §CCounter-Measures prepared ([?CAS.var_coup_countermeasures_prepared])§!, the coup will §Rsucceed§!."
+ CAS_coup_will_not_succeed_loc:0 "Due to the current §YStrength Level ([?CAS.var_coup_strength_level])§! of the planned coup and the number of §CCounter-Measures prepared ([?CAS.var_coup_countermeasures_prepared])§!, the coup will §Gfail§!."
+ CAS_empty_loc:0 ""
  
  #country flags
  nazi_coup:0 "§RDer Neu Ordung!§!"

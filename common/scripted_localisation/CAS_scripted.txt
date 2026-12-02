@@ -277,3 +277,71 @@ defined_text = {
 		localization_key = CAS_nazis_been_purged_loc
 	}
 }
+defined_text = {
+	name = CAS_COUP_STRENGTH_SCRLOC
+	text = {
+		trigger = {
+			tag = CAS
+			has_country_flag = CAS_coup_in_motion_flag
+		}
+		localization_key = CAS_coup_strength_indic_loc
+	}
+	text = {
+		trigger = {
+			tag = CAS
+			NOT = { has_country_flag = CAS_coup_in_motion_flag }
+		}
+		localization_key = CAS_empty_loc
+	}
+}
+defined_text = {
+	name = CAS_COUP_COUNTER_SCRLOC
+	text = {
+		trigger = {
+			tag = CAS
+			has_country_flag = CAS_coup_in_motion_flag
+		}
+		localization_key = CAS_coup_counterstrength_loc
+	}
+	text = {
+		trigger = {
+			tag = CAS
+			NOT = { has_country_flag = CAS_coup_in_motion_flag }
+		}
+		localization_key = CAS_empty_loc
+	}
+}
+defined_text = {
+	name = CAS_WILL_SUCCEED_SCRLOC
+	text = {
+		trigger = {
+			tag = CAS
+			has_country_flag = CAS_coup_in_motion_flag
+		}
+		localization_key = CAS_coup_success_indic_loc
+	}
+	text = {
+		trigger = {
+			tag = CAS
+			NOT = { has_country_flag = CAS_coup_in_motion_flag }
+		}
+		localization_key = CAS_empty_loc
+	}
+}
+defined_text = {
+	name = CAS_WILL_SUCCEED_DETERMINE_SCRLOC
+	text = {
+		trigger = {
+			tag = CAS
+			check_variable = { CAS.var_coup_strength_level > CAS.var_coup_countermeasures_prepared }
+		}
+		localization_key = CAS_coup_will_succeed_loc
+	}
+	text = {
+		trigger = {
+			tag = CAS
+			NOT = { check_variable = { CAS.var_coup_strength_level > CAS.var_coup_countermeasures_prepared } }
+		}
+		localization_key = CAS_coup_will_not_succeed_loc
+	}
+}
