@@ -1792,6 +1792,45 @@ characters = {
 		}
 	}
 
+	SIN_Paul_Watson = {
+		name = SIN_Paul_Watson
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SIN/Paul_Watson.dds"
+				small = "gfx/interface/ideas/SIN/military_Paul_Watson.dds"
+			}
+		}
+		navy_leader = {
+			traits = { cuts_corners }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 3
+			coordination_skill = 3
+			visible = { has_completed_focus = SIN_a_pirate_navy }
+		}
+		advisor = {
+			slot = theorist
+			idea_token = theorist_Paul_Watson
+			ledger = navy
+			cost = 100	
+			available = {
+				has_completed_focus = SIN_a_pirate_navy
+			}
+			visible = {
+				original_tag = SIN
+				NOT = {
+					has_completed_focus = SIN_a_standing_army
+				}
+			}
+			traits = { naval_theorist }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
 	#national guard (https://web.archive.org/web/20201112191957/https://co.ng.mil/About/Executive-Leadership/)
 	SIN_Laura_Clellan = {
 		name = SIN_Laura_Clellan
@@ -1811,7 +1850,7 @@ characters = {
 			planning_skill = 2
 			logistics_skill = 4
 			visible = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_the_establishment_coup
 			}
 		}
 		advisor = {
@@ -1826,7 +1865,7 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_the_establishment_coup
 			}
 			traits = { army_chief_organizational_2 }
 			ai_will_do = {
@@ -1852,7 +1891,7 @@ characters = {
 			planning_skill = 2
 			logistics_skill = 2
 			visible = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_the_establishment_coup
 			}
 		}
 		advisor = {
@@ -1867,7 +1906,7 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_the_establishment_coup
 			}
 			traits = { army_regrouping_2 }
 			ai_will_do = {
@@ -1893,7 +1932,7 @@ characters = {
 			planning_skill = 1
 			logistics_skill = 1
 			visible = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_the_establishment_coup
 			}
 		}
 		advisor = {
@@ -1908,7 +1947,7 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_the_establishment_coup
 			}
 			traits = { SIN_dmva_director }
 			ai_will_do = {
@@ -2057,7 +2096,7 @@ characters = {
 			planning_skill = 3
 			logistics_skill = 1
 			visible = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_reestablish_national_guard
 			}
 		}
 		advisor = {
@@ -2072,7 +2111,7 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_reestablish_national_guard
 			}
 			traits = { army_chief_offensive_2 }
 			ai_will_do = {
@@ -2098,7 +2137,7 @@ characters = {
 			planning_skill = 1
 			logistics_skill = 1
 			visible = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_reestablish_national_guard
 			}
 		}
 	}
@@ -2120,7 +2159,7 @@ characters = {
 			planning_skill = 1
 			logistics_skill = 1
 			visible = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_reestablish_national_guard
 			}
 		}
 	}
@@ -2308,7 +2347,7 @@ characters = {
 			planning_skill = 1
 			logistics_skill = 1
 			visible = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_reestablish_national_guard
 			}
 		}
 	}
@@ -2330,7 +2369,125 @@ characters = {
 			planning_skill = 1
 			logistics_skill = 1
 			visible = {
-				has_completed_focus = SIN_a_standing_army
+				has_completed_focus = SIN_reestablish_national_guard
+			}
+		}
+	}
+
+	#admirals
+	SIN_Dennis_Collins = {
+		name = SIN_Dennis_Collins
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SIN/Dennis_Collins.dds"
+				small = "gfx/interface/ideas/SIN/military_Dennis_Collins.dds"
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer navy_career_officer superior_tactician }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+			visible = { has_completed_focus = SIN_call_for_admirals }
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = chief_Dennis_Collins
+			ledger = navy
+			cost = 150	
+			available = {
+				has_completed_focus = SIN_call_for_admirals
+			}
+			visible = {
+				original_tag = SIN
+				NOT = {
+					has_completed_focus = SIN_the_ragtag_group
+				}
+			}
+			traits = { navy_chief_maneuver_1 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	SIN_Michelle_Howard = {
+		name = SIN_Michelle_Howard
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SIN/Michelle_Howard.dds"
+				small = "gfx/interface/ideas/SIN/military_Michelle_Howard.dds"
+			}
+		}
+		navy_leader = {
+			traits = { old_guard_navy bold spotter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 3
+			visible = { has_completed_focus = SIN_call_for_admirals }
+		}
+		advisor = {
+			slot = high_command
+			idea_token = command_Michelle_Howard
+			ledger = navy
+			cost = 100
+			available = {
+				has_completed_focus = SIN_call_for_admirals
+			}
+			visible = {
+				original_tag = SIN
+				NOT = {
+					has_completed_focus = SIN_the_ragtag_group
+				}
+			}
+			traits = { navy_fleet_logistics_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	SIN_Eileen_Laubacher = {
+		name = SIN_Eileen_Laubacher
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SIN/Eileen_Laubacher.dds"
+				small = "gfx/interface/ideas/SIN/military_Eileen_Laubacher.dds"
+			}
+		}
+		navy_leader = {
+			traits = { navy_media_personality fly_swatter cruiser_captain }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 3
+			coordination_skill = 1
+			visible = { has_completed_focus = SIN_call_for_admirals }
+		}
+		advisor = {
+			slot = theorist
+			idea_token = theorist_Eileen_Laubacher
+			ledger = navy
+			cost = 100	
+			available = {
+				has_completed_focus = SIN_call_for_admirals
+			}
+			visible = {
+				original_tag = SIN
+				NOT = {
+					has_completed_focus = SIN_the_ragtag_group
+				}
+			}
+			traits = { naval_theorist }
+			ai_will_do = {
+				factor = 1
 			}
 		}
 	}

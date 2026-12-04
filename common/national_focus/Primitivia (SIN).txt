@@ -1842,6 +1842,10 @@ focus_tree = {
 			add_state_core = 416
 			add_state_core = 424
 			add_state_core = 510
+			custom_effect_tooltip = generic_skip_one_line_tt
+            show_unit_leaders_tooltip = SIN_Laura_Clellan
+			show_unit_leaders_tooltip = SIN_William_D_Woods
+			show_unit_leaders_tooltip = SIN_Brey_Hopkins
 		}
 		prerequisite = {
 			focus = SIN_victorious_ted
@@ -7301,6 +7305,13 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+            show_unit_leaders_tooltip = SIN_Scott_Sherman
+			show_unit_leaders_tooltip = SIN_Patrick_Uschuk
+			show_unit_leaders_tooltip = SIN_Michael_J_Bruno
+			show_unit_leaders_tooltip = SIN_Floyd_W_Dunstan
+			show_unit_leaders_tooltip = SIN_Troy_Cook
+			show_unit_leaders_tooltip = SIN_Micah_Fesler
+			show_unit_leaders_tooltip = SIN_Lisa_E_Perry
             
 		}
 		prerequisite = {
@@ -7766,6 +7777,7 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			show_unit_leaders_tooltip = SIN_Radullan_Sahiron
+			show_unit_leaders_tooltip = SIN_Paul_Watson
             
 		}
 		prerequisite = {
@@ -7934,6 +7946,11 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+            show_unit_leaders_tooltip = SIN_Doug_Paul
+			show_unit_leaders_tooltip = SIN_Charles_Zanoff
+			show_unit_leaders_tooltip = SIN_Edward_Macias
+			show_unit_leaders_tooltip = SIN_Bren_Rogers
+			show_unit_leaders_tooltip = SIN_Charles_Beatty
             
 		}
 		prerequisite = {
@@ -8051,7 +8068,9 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-            
+            show_unit_leaders_tooltip = SIN_Dennis_Collins
+			show_unit_leaders_tooltip = SIN_Michelle_Howard
+			show_unit_leaders_tooltip = SIN_Eileen_Laubacher
 		}
 		prerequisite = {
 			focus = SIN_a_standing_army
