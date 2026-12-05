@@ -790,6 +790,39 @@ ideas = {
 				}
 			}
 		}
+		ALA_true_army = {
+			#picture = 
+			modifier = {
+				army_attack_factor = 0.1
+				army_speed_factor = 0.1
+				max_dig_in_factor = -0.2
+			}
+		}
+		ALA_true_army_1 = {
+			#picture = 
+			modifier = {
+				army_attack_factor = 0.15
+				army_speed_factor = 0.1
+				army_org_factor = 0.05
+				army_morale_factor = 0.05
+				training_time_factor = 0.25
+				max_dig_in_factor = -0.2
+			}
+		}
+		ALA_cruise_missiles = {
+			#picture = 
+			modifier = {
+				
+			}
+			equipment_bonus = {
+				cruise_missile_equipment = {
+					reliability = 0.1
+					air_range = 0.1
+					air_bombing = 0.15
+					build_cost_ic = 0.1
+				}
+			}
+		}
 	}
 	industrial_concern = {
 		ALA_aidea = {

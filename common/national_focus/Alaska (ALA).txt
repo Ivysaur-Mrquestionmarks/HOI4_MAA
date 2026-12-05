@@ -15,7 +15,7 @@
 		id = ALA_the_alaskan_airforce
 		icon = GFX_goal_Send_the_Radicals_to_the_Mountains
 		cost = 3
-		x = 30
+		x = 14
 		y = 8
 		relative_position_id = ALA_the_alaskan_economy
 		ai_will_do = { 
@@ -40,8 +40,9 @@
 			focus = ALA_the_alaskan_airforce
 		}
 		completion_reward = {
-			air_experience = 25
-			add_war_support = 0.05
+			custom_effect_tooltip = ALA_modify_shadow_of_pac_tt
+			add_to_variable = { ALA_air_accidents_factor = -0.15 tooltip = air_accidents_factor_tt }
+			add_to_variable = { ALA_air_ace_generation_chance_factor = 0.1 tooltip = air_ace_generation_chance_factor_tt }
 		}
 	}
 	focus = {
@@ -97,8 +98,8 @@
 			focus = ALA_make_the_most_of_what_we_have
 		}
 		completion_reward = {
-			air_experience = 25
-			add_war_support = 0.05
+			custom_effect_tooltip = ALA_modify_shadow_of_pac_tt
+			add_to_variable = { ALA_air_ace_generation_chance_factor = 0.2 tooltip = air_ace_generation_chance_factor_tt }
 		}
 	}
 	focus = {
@@ -214,8 +215,9 @@
 			focus = ALA_the_alaskan_airforce
 		}
 		completion_reward = {
-			air_experience = 25
-			add_war_support = 0.05
+			custom_effect_tooltip = ALA_modify_shadow_of_pac_tt
+			add_to_variable = { ALA_experience_gain_air_factor = 0.1 tooltip = experience_gain_air_factor_tt }
+			add_to_variable = { ALA_air_mastery_gain_factor = 0.1 tooltip = air_mastery_gain_factor_tt }
 		}
 	}
 	focus = {
@@ -232,8 +234,8 @@
 			focus = ALA_hone_in_aerospace_research
 		}
 		completion_reward = {
-			air_experience = 25
-			add_war_support = 0.05
+			custom_effect_tooltip = ALA_modify_shadow_of_pac_tt
+			add_to_variable = { ALA_air_accidents_factor = -0.1 tooltip = air_accidents_factor_tt }
 		}
 	}
 	focus = {
@@ -289,8 +291,10 @@
 			focus = ALA_multirole_capabilities
 		}
 		completion_reward = {
-			air_experience = 25
-			add_war_support = 0.05
+			custom_effect_tooltip = ALA_modify_shadow_of_pac_tt
+			add_to_variable = { ALA_air_accidents_factor = -0.1 tooltip = air_accidents_factor_tt }
+			add_to_variable = { ALA_experience_gain_air_factor = 0.1 tooltip = experience_gain_air_factor_tt }
+			add_to_variable = { ALA_air_mastery_gain_factor = 0.1 tooltip = air_mastery_gain_factor_tt }
 		}
 	}
 	focus = {
@@ -316,7 +320,7 @@
 		id = ALA_the_alaskan_navy
 		icon = GFX_goal_Send_the_Radicals_to_the_Mountains
 		cost = 3
-		x = 15
+		x = 3
 		y = 8
 		relative_position_id = ALA_the_alaskan_economy
 		ai_will_do = { 
@@ -346,7 +350,7 @@
 		}
 		completion_reward = {
 			custom_effect_tooltip = ALA_modify_shadow_of_pac_tt
-			add_to_variable = { ALA_naval_mastery_gain_factor = 0.15 tooltip = naval_mastery_gain_factor_tt }
+			add_to_variable = { ALA_naval_mastery_gain_factor = 0.2 tooltip = naval_mastery_gain_factor_tt }
 			add_to_variable = { ALA_experience_gain_navy_factor = 0.1 tooltip = experience_gain_navy_factor_tt }
 			add_to_variable = { ALA_naval_coordination = 0.1 tooltip = naval_coordination_tt }
 		}
@@ -366,8 +370,8 @@
 			focus = ALA_the_old_guard
 		}
 		completion_reward = {
-			navy_experience = 25
-			add_war_support = 0.05
+			custom_effect_tooltip = ALA_modify_shadow_of_pac_tt
+			add_to_variable = { ALA_naval_org_factor = 0.1 tooltip = navy_org_factor_tt }
 		}
 	}
 	focus = {
@@ -388,6 +392,7 @@
 			custom_effect_tooltip = ALA_modify_shadow_of_pac_tt
 			add_to_variable = { ALA_naval_morale_factor = 0.1 tooltip = naval_morale_factor_tt }
 			add_to_variable = { ALA_naval_org_factor = 0.1 tooltip = navy_org_factor_tt }
+			add_to_variable = { ALA_navy_leader_cost_factor = -0.15 tooltip = navy_leader_cost_factor_tt }
 		}
 	}
 	focus = {
@@ -407,6 +412,8 @@
 		completion_reward = {
 			custom_effect_tooltip = ALA_modify_shadow_of_pac_tt
 			add_to_variable = { ALA_navy_leader_cost_factor = -0.3 tooltip = navy_leader_cost_factor_tt }
+			add_to_variable = { ALA_naval_mastery_gain_factor = 0.1 tooltip = naval_mastery_gain_factor_tt }
+			add_to_variable = { ALA_naval_org_factor = 0.1 tooltip = navy_org_factor_tt }
 		}
 	}
 	focus = {
@@ -425,7 +432,8 @@
 		}
 		completion_reward = {
 			custom_effect_tooltip = ALA_modify_shadow_of_pac_tt
-			add_to_variable = { ALA_experience_gain_navy_factor = 0.3 tooltip = experience_gain_navy_factor_tt }
+			add_to_variable = { ALA_experience_gain_navy_factor = 0.25 tooltip = experience_gain_navy_factor_tt }
+			add_to_variable = { ALA_naval_mastery_gain_factor = 0.1 tooltip = naval_mastery_gain_factor_tt }
 		}
 	}
 	focus = {
@@ -468,6 +476,7 @@
 			add_to_variable = { ALA_war_support_factor = 0.1 tooltip = war_support_factor_tt }
 			add_to_variable = { ALA_naval_mastery_gain_factor = 0.15 tooltip = naval_mastery_gain_factor_tt }
 			add_to_variable = { ALA_navy_leader_cost_factor = -0.15 tooltip = navy_leader_cost_factor_tt }
+			add_to_variable = { ALA_experience_gain_navy_factor = 0.25 tooltip = experience_gain_navy_factor_tt }
 		}
 	}
 	focus = {
@@ -733,7 +742,7 @@
 		id = ALA_the_alaskan_army
 		icon = GFX_goal_Send_the_Radicals_to_the_Mountains
 		cost = 3
-		x = 0
+		x = -12
 		y = 8
 		relative_position_id = ALA_the_alaskan_economy
 		ai_will_do = { 
@@ -1024,6 +1033,8 @@
 			focus = ALA_the_alaskan_army
 		}
 		completion_reward = {
+			add_ideas = ALA_true_army
+
 			custom_effect_tooltip = ALA_modify_shadow_of_pac_tt
 			add_to_variable = { ALA_land_mastery_gain_factor = 0.1 tooltip = land_mastery_gain_factor_tt }
 			add_to_variable = { ALA_experience_gain_army_factor = 0.15 tooltip = experience_gain_army_factor_tt }
@@ -1043,8 +1054,18 @@
 			focus = ALA_forging_a_true_army
 		}
 		completion_reward = {
-			army_experience = 25
-			add_war_support = 0.05
+			add_equipment_to_stockpile = {
+				type = artillery_equipment_1
+				amount = 500
+			}
+			random_owned_state = {
+				add_building_construction = {
+					type = arms_factory
+					instant = yes
+					level = 1
+				}
+				add_extra_state_shared_building_slots = 1
+			}
 		}
 	}
 	focus = {
@@ -1061,8 +1082,7 @@
 			focus = ALA_artillery_production
 		}
 		completion_reward = {
-			army_experience = 25
-			add_war_support = 0.05
+			add_ideas = ALA_cruise_missiles
 		}
 	}
 	focus = {
@@ -1136,8 +1156,10 @@
 			focus = ALA_forging_a_true_army
 		}
 		completion_reward = {
-			army_experience = 25
-			add_war_support = 0.05
+			swap_ideas = {
+				remove_idea = ALA_true_army
+				add_idea = ALA_true_army_1
+			}
 		}
 	}
 	focus = {
