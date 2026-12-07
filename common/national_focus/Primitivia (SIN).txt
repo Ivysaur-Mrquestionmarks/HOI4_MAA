@@ -7657,7 +7657,7 @@ focus_tree = {
 			}
 			capital_scope = {
 				create_unit = {
-			    	division = "name = \"Elephants\" division_template = \"Elephants\" start_equipment_factor = 1 start_experience_factor = 1 "
+			    	division = "name = \"Ivory Stompers\" division_template = \"Elephants\" start_equipment_factor = 1 start_experience_factor = 1 "
 		 	   		owner = SIN
 				}
 			}
@@ -8188,6 +8188,648 @@ focus_tree = {
 			focus = SIN_a_true_american_army
 		}
 	}
+
+	focus = {
+		id = SIN_palantir_reforged
+		icon = TODO
+		x = -16
+		y = 5
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_expand_palantir
+		}
+		allow_branch = {
+			has_country_flag = SIN_palantir_coup
+		}
+
+	}
+
+	focus = {
+		id = SIN_palantir_based
+		icon = TODO
+		x = -12
+		y = 5
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_expand_palantir
+		}
+		allow_branch = {
+			has_country_flag = SIN_palantir_coup
+		}
+
+	}
+
+	focus = {
+		id = SIN_mordor
+		icon = TODO
+		x = -14
+		y = 6
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_palantir_reforged
+		}
+		prerequisite = {
+			focus = SIN_palantir_based
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_surveillance_state
+		icon = TODO
+		x = -15
+		y = 7
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_mordor
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_ai_integration
+		icon = TODO
+		x = -13
+		y = 7
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_mordor
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_fuck_civil_liberties
+		icon = TODO
+		x = -16
+		y = 8
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_surveillance_state
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_predictive_policing
+		icon = TODO
+		x = -16
+		y = 9
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_fuck_civil_liberties
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_i_am_sauron
+		icon = TODO
+		x = -14
+		y = 8
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_ai_integration
+		}
+		prerequisite = {
+			focus = SIN_surveillance_state
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_build_barad-dur
+		icon = TODO
+		x = -14
+		y = 9
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_i_am_sauron
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_i_am_sorry_mr_president
+		icon = TODO
+		x = -10
+		y = 7
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_mordor
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_invade_rohan
+		icon = TODO
+		x = -12
+		y = 8
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_i_am_sorry_mr_president
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_invade_eriador
+		icon = TODO
+		x = -10
+		y = 8
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_i_am_sorry_mr_president
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_invade_rhun
+		icon = TODO
+		x = -8
+		y = 8
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_i_am_sorry_mr_president
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_invade_gondor
+		icon = TODO
+		x = -10
+		y = 9
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_invade_rohan
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_invade_gondor
+		icon = TODO
+		x = -10
+		y = 9
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_invade_rohan
+		}
+		prerequisite = {
+			focus = SIN_invade_eriador
+		}
+		prerequisite = {
+			focus = SIN_invade_rhun
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_invade_the_misty_mountains
+		icon = TODO
+		x = -18
+		y = 7
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_mordor
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_invade_the_misty_mountains
+		icon = TODO
+		x = -18
+		y = 7
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_mordor
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_invade_lindon
+		icon = TODO
+		x = -18
+		y = 8
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_invade_the_misty_mountains
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_defeat_all_kingdoms_of_men #mop up
+		icon = TODO
+		x = -18
+		y = 9
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_invade_lindon
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
+	focus = {
+		id = SIN_one_ring_to_rule_them_all
+		icon = TODO
+		x = -14
+		y = 10
+
+		cost = 3
+		ai_will_do = {
+			
+		}
+		available = {
+		}
+		
+		bypass = {
+
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+            
+		}
+		prerequisite = {
+			focus = SIN_defeat_all_kingdoms_of_men
+		}
+		prerequisite = {
+			focus = SIN_build_barad-dur
+		}
+		prerequisite = {
+			focus = SIN_invade_gondor
+		}
+		prerequisite = {
+			focus = SIN_predictive_policing
+		}
+		#allow_branch = {
+		#	has_country_flag = SIN_palantir_coup
+		#}
+
+	}
+
 
 
 
