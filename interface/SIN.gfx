@@ -313,5 +313,14 @@ spriteTypes = {
 		name = "GFX_idea_sin_muslim_minority"
 		texturefile = "gfx/interface/ideas/SIN/SIN_muslim_minority.dds"
 	}
+
+	spriteType = {
+		name = "GFX_bop_SIN_chapo_side"
+		texturefile = "gfx/interface/bop/bop_SIN_chapo_side.dds"
+	}
+	spriteType = {
+		name = "GFX_bop_SIN_ted_side"
+		texturefile = "gfx/interface/bop/bop_SIN_ted_side.dds"
+	}
 }
 

@@ -5,7 +5,7 @@ SIN_ted_chapo_bop = {
     decision_category = SIN_ted_chapo_balance_of_power_category
     side = {
         id = chapo_side
-        icon = GFX_bop_SWI_centralization_council_side
+        icon = GFX_bop_SIN_chapo_side
         range = {
             id = absolute_chapo_power
             min = -1
@@ -58,7 +58,7 @@ SIN_ted_chapo_bop = {
     }
     side = {
         id = ted_side
-        icon = GFX_bop_SWI_centralization_canton_side
+        icon = GFX_bop_SIN_ted_side
 		range = {
             id = small_ted_power
             min = 0.15
