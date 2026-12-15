@@ -787,3 +787,206 @@ great_war_infantry = {
 
     }
 }
+
+shock_infantry = {
+    track = infantry
+    name = SUBDOCTRINE_shock_infantry
+    description = SUBDOCTRINE_shock_infantry_DESC
+    icon = GFX_doctrine_mobile_infantry_medium
+
+    xp_cost = 100
+    xp_type = army
+
+    available = {
+	AND = {
+       		has_tech = infantry_AA_equipment_1
+		has_tech = infantry_AT_equipment_1
+	}
+    }
+
+    ai_will_do = { 
+        base = 0
+    }
+
+	shock_infantry = {
+		soft_attack = 0.05
+		breakthrough = 0.15
+	}
+	infantry = {
+		defense = 0.35
+		breakthrough = -0.5
+	}
+    	effect = {
+		unlock_subunit = shock_infantry
+		division_template = {
+    			name = "shock infantry"
+    			priority = 2
+    			#template_counter = 0
+    			regiments = {
+    			    	shock_infantry = { x = 0 y = 0 }
+        			shock_infantry = { x = 0 y = 1 }
+        			shock_infantry = { x = 0 y = 2 }
+        			shock_infantry = { x = 0 y = 3 }
+				shock_infantry = { x = 0 y = 4 }
+    			    	shock_infantry = { x = 1 y = 0 }
+        			shock_infantry = { x = 1 y = 1 }
+        			shock_infantry = { x = 1 y = 2 }
+        			shock_infantry = { x = 1 y = 3 }
+				shock_infantry = { x = 1 y = 4 }
+    			}
+		}
+	}
+
+    rewards = {
+        divided_roles = {
+		shock_infantry = {
+			soft_attack = 0.1
+		}
+            	infantry = {
+                	max_organisation = 10
+			entrenchment = 0.15
+            	}
+            	engineer = {
+                	battalion_mult = {
+                    		category = category_light_infantry
+                    		entrenchment = 0.02
+                	}
+            	}
+        }
+        long_term_trench_warfare = {
+            max_dig_in = 7
+        }
+        exploit_breakthroughs = {
+		shock_infantry = {
+			maximum_speed = 0.25
+			max_organisation = 5
+			default_morale = 0.1
+		}
+            	category_vehicle_infantry = {
+                	max_organisation = 3
+			maximum_speed = 0.2
+			default_morale = 0.1
+            	}
+		IFV = {
+                	maximum_speed = 0.05
+			max_organisation = 2
+            	}
+        }
+        low_rotation_warfare = {
+            	infantry = {
+                	max_organisation = 40
+			default_morale = -0.1
+			defense = 0.15
+			entrenchment = 0.15
+            	}
+        }
+        metodical_warfare = {
+            category_all_infantry = {
+                max_organisation = 5
+                soft_attack = 0.1
+            }
+            IFV = {
+                soft_attack = 0.1
+            }
+            artillery = {
+                battalion_mult = {
+                    category = category_light_infantry
+                    soft_attack = 0.05
+                }
+            }
+        }
+        
+
+    }
+}
+
+autonomous_infantry = {
+    track = infantry
+    name = SUBDOCTRINE_autonomous_infantry
+    description = SUBDOCTRINE_autonomous_infantry_DESC
+    icon = GFX_doctrine_mobile_infantry_medium
+
+    xp_cost = 100
+    xp_type = army
+
+    available = {
+	AND = {
+       		has_tech = infantry_AA_equipment_1
+		has_tech = infantry_AT_equipment_1
+	}
+    }
+
+	#custom_modifier_tooltip = tech_inf_AA
+	#custom_modifier_tooltip = tech_inf_AT
+
+
+            category_all_infantry = {
+                max_organisation = 5
+		need = {
+			infantry_AA_equipment = 10
+			infantry_AT_equipment = 10
+		}
+            }
+
+    	effect = {
+		custom_effect_tooltip = tech_inf_AT
+		custom_effect_tooltip = tech_inf_AA
+	}
+
+
+    rewards = {
+        self_sustaining_infantry = {
+		pocket_penalty = -0.1
+		category_all_infantry = {
+			supply_consumption = -0.15
+			max_strength = 0.15
+		}
+        }
+
+        quick_recovery = {
+            	category_all_infantry = {
+			default_morale = 0.1
+			defense = 0.05
+			entrenchment = 0.2
+		}
+            	engineer = {
+                	battalion_mult = {
+                    		category = category_light_infantry
+                    		entrenchment = 0.02
+                	}
+            	}
+        }
+        prolonged_exploits = {
+		no_supply_grace = 72
+		out_of_supply_factor = -0.15
+
+            	category_vehicle_infantry = {
+                	max_organisation = 10
+			supply_consumption = -0.1
+			max_strength = 0.1			
+            	}
+
+        }
+        integrated_artillery_support = {
+            artillery = {
+                battalion_mult = {
+                    category = category_light_infantry
+                    soft_attack = 0.1
+                    breakthrough = 0.15
+                }
+            }
+        }
+        infantry_primacy = {
+            category_all_infantry = {
+		combat_width = -0.2
+                max_organisation = 5
+                soft_attack = 0.1
+		defense = 0.1
+		breakthrough = 0.1
+            }
+
+        }
+        
+
+    }
+}
