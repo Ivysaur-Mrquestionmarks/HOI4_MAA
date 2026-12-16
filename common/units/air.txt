@@ -9,6 +9,8 @@ sub_units = {
 		need = { small_plane_airframe = 1 }
 		categories = { category_cas }
 		land_air_wing_size = 48
+  mega_carrier_air_wing_size = 25
+		carrier_air_wing_size = 10
 	}
 
 	navy_heli = {
