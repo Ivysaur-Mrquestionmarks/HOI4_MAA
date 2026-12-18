@@ -1,0 +1,14 @@
+focus_tree = {
+	id = mex_com
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ZAP
+		}
+		modifier = {
+			#add = 25
+			#tag = ZAP
+		}
+	}
+}
