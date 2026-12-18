@@ -11,4 +11,194 @@ focus_tree = {
 			#tag = ZAP
 		}
 	}
+	focus = {
+		id = ZAP_state_of_the_revolution
+		icon = GFX_goal_unknown
+		cost = 10
+		x = 10
+		y = 2
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_prepare_for_conflict
+		icon = GFX_goal_unknown
+		cost = 5
+		relative_position_id = ZAP_state_of_the_revolution
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_state_of_the_revolution
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_prepare_our_forces
+		icon = GFX_goal_unknown
+		cost = 4
+		relative_position_id = ZAP_prepare_for_conflict
+		x = -2
+		y = 1
+		prerequisite = {
+			focus = ZAP_prepare_for_conflict
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_build_more_weapons
+		icon = GFX_goal_unknown
+		cost = 4
+		relative_position_id = ZAP_prepare_for_conflict
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = ZAP_prepare_for_conflict
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_train_fighters
+		icon = GFX_goal_unknown
+		cost = 3
+		relative_position_id = ZAP_prepare_our_forces
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_prepare_our_forces
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_buy_weapons
+		icon = GFX_goal_unknown
+		cost = 3
+		relative_position_id = ZAP_prepare_our_forces
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_prepare_our_forces
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_underground_workshops
+		icon = GFX_goal_unknown
+		cost = 4
+		relative_position_id = ZAP_build_more_weapons
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_build_more_weapons
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_smuggle_resources
+		icon = GFX_goal_unknown
+		cost = 3
+		relative_position_id = ZAP_build_more_weapons
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_build_more_weapons
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_expand_recruitment
+		icon = GFX_goal_unknown
+		cost = 3
+		relative_position_id = ZAP_train_fighters
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_train_fighters
+		}
+		prerequisite = {
+			focus = ZAP_buy_weapons
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_revolutionary_industry
+		icon = GFX_goal_unknown
+		cost = 3
+		relative_position_id = ZAP_underground_workshops
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_underground_workshops
+		}
+		prerequisite = {
+			focus = ZAP_smuggle_resources
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_el_fuego_se_alza
+		icon = GFX_goal_unknown
+		cost = 4
+		relative_position_id = ZAP_prepare_for_conflict
+		x = 0
+		y = 4
+		prerequisite = {
+			focus = ZAP_expand_recruitment
+		}
+		prerequisite = {
+			focus = ZAP_revolutionary_industry
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_war_start
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_el_fuego_se_alza
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_el_fuego_se_alza
+		}
+		#allow_branch = {
+			#has_completed_focus = ZAP_el_fuego_se_alza
+		#}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
 }
