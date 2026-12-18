@@ -175,23 +175,6 @@ characters={
 			id = -1
 		}
 	}
-	LAS_allen_ford = { #Orange Order Leader
-		name = "Allen Ford"
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/LAS/LAS_allen_ford.png"
-			}
-			army = {
-				large = "gfx/leaders/LAS/LAS_allen_ford.png"
-			}
-		}
-		#country_leader = {
-		#	traits = {
-		#		###
-		#	}
-		#	ideology = fundamentalism
-		#}
-	}
 	LAS_council_of_families = {
 		name = "Council of Families"
 		portraits = {
@@ -309,29 +292,6 @@ characters={
 				JUNO_unpopular 
 			}
 			ideology = maoism
-		}
-	}
-	LAS_david_armstrong_jones_second_earl_of_snowdon = {
-		name = "Viscount Linley"
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/LAS/LAS_david_armstrong_jones.tga"
-			}
-			army = {
-				large = "gfx/leaders/LAS/LAS_david_armstrong_jones.tga"
-			}
-		}
-	}
-	LAS_tristan_morrow = { #SECRET PATH
-		name = "Tristan Morrow"
-		gender = female #transgender
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/LAS/tristan_morrow.dds"
-			}
-			army = {
-				large = "gfx/leaders/LAS/tristan_morrow.dds"
-			}
 		}
 	}
 	LAS_steve_wynn = {
@@ -670,66 +630,6 @@ characters={
 			}
 			traits = {
 				 navy_amphibious_assault_1
-			}
-		}
-	}
-	#Orange Guy
-	LAS_michael_butler = {
-		name = "Michael Butler"
-		portraits = {
-			army = {
-				small = "gfx/interface/ideas/LAS/Michael_Butler_General.png"
-				large = "gfx/leaders/LAS/LAS_michael_butler.png"
-			}
-			civilian = {
-				small = "gfx/interface/ideas/LAS/Michael_Butler_General.png"
-				large = "gfx/leaders/LAS/LAS_michael_butler.png"
-			}
-		}
-		corps_commander = {
-			traits = { militias_officer } 
-			skill = 1
-			attack_skill = 1
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 1
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = LAS_michael_butler_advisor
-			cost = 150
-			allowed = {
-				original_tag = LAS
-			}
-			visible = {
-				original_tag = LAS
-			}
-			available = {
-				#has_government = autocratic
-			}
-			traits = {
-				 royalist_bulldog
-			}
-		}
-	}
-
-	LAS_mad_dog_adair = {
-		name = "Johnny Adair"
-		portraits = {
-			army = {
-				small = "gfx/interface/ideas/LAS/Johnny_Adair_General.dds"
-				large = "gfx/leaders/LAS/LAS_johnny_adair.dds"
-			}
-		}
-		corps_commander = {
-			traits = { trait_reckless harsh_leader inflexible_strategist trickster guerilla_fighter substance_abuser } 
-			skill = 3
-			attack_skill = 4
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 3
-			visible = {
-				has_completed_focus = LAS_2_contact_uda
 			}
 		}
 	}
