@@ -45,7 +45,7 @@ recruit_character = SIN_Collective_Leadership
 recruit_character = SIN_Art_Goodtimes
 
 ### Advisors ###
-recruit_character = SIN_robert_p_hanssen
+recruit_character = SIN_Harold_Nicholson
 
 #Islamists
 recruit_character = SIN_Muhanad_Mahmoud_Al_Farekh
@@ -128,6 +128,10 @@ recruit_character = SIN_Dennis_Collins
 recruit_character = SIN_Michelle_Howard
 recruit_character = SIN_Eileen_Laubacher
 
+### Scientists ###
+recruit_character = SIN_Noshir_Gowadia
+
+
 set_politics = {
 	ruling_party = autocratic
 	last_election = "2020.11.3"
@@ -154,17 +158,6 @@ add_ideas = {
 add_timed_idea = {
 	idea = SIN_criminal_influx
 	days = 90
-}
-if = {
-	limit = { has_dlc = "La Resistance" }
-	create_operative_leader = {
-		name = "Robert P Hanssen"
-		GFX = GFX_portrait_RobertPHanssenSpy
-		traits = { operative_well_groomed }
-		bypass_recruitment = no
-		available_to_spy_master = yes
-		nationalities = { SIN USA PRA FRA }
-	}
 }
 
 add_equipment_to_stockpile = {
@@ -216,3 +209,36 @@ set_country_flag = SIN_factions_unlocked_flag
 		id = colorado.10
 		days = 75
 	}
+
+if = {
+	limit = { has_dlc = "La Resistance" }
+	create_operative_leader = {
+		name = "Joshua Schulte"
+		GFX = GFX_portrait_Joshua_Schulte
+		traits = { operative_infiltrator }
+		bypass_recruitment = yes
+		available_to_spy_master = yes
+		nationalities = { SIN FRA TEX }
+		gender = male
+	}
+
+	create_operative_leader = {
+		name = "Kendall Myers"
+		GFX = GFX_portrait_Kendall_Myers
+		traits = { operative_linguist operative_natural_orator }
+		bypass_recruitment = yes
+		available_to_spy_master = yes
+		nationalities = { SIN FRA CUB CUC }
+		gender = male
+	}
+
+	create_operative_leader = {
+		name = "Robert Hanssen"
+		GFX = GFX_portrait_Robert_Hanssen
+		traits = { operative_safe_cracker operative_well_groomed }
+		bypass_recruitment = yes
+		available_to_spy_master = yes
+		nationalities = { SIN USA NPA }
+		gender = male
+	}
+}

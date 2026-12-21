@@ -17,10 +17,6 @@ spriteTypes = {
 		texturefile = "gfx/leaders/ALA/Edward_Snowden.tga"
 	}
 	spriteType = {
-		name = "GFX_portrait_RobertPHanssenSpy"
-		texturefile = "gfx/leaders/SIN/RobertPHanssenSpy.tga"
-	}
-	spriteType = {
 		name = "GFX_portrait_Cooper_Good_Boy"
 		texturefile = "gfx/leaders/DET/Cooper_Good_Boy.png"
 	}
@@ -79,6 +75,18 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_portrait_dog_the_bounty_hunter"
 		texturefile = "gfx/leaders/USA/dog_the_bounty_hunter.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_Joshua_Schulte"
+		texturefile = "gfx/leaders/SIN/Joshua_Schulte.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Kendall_Myers"
+		texturefile = "gfx/leaders/SIN/Kendall_Myers.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Robert_Hanssen"
+		texturefile = "gfx/leaders/SIN/Robert_Hanssen.dds"
 	}
 	
 	#Leader Portraits

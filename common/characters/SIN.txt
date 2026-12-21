@@ -322,16 +322,16 @@ characters = {
 
 	### Military Staff and Political Advisors ###
 	# Political Advisors #
-	SIN_robert_p_hanssen = {
-		name = SIN_robert_p_hanssen
+	SIN_Harold_Nicholson = {
+		name = SIN_Harold_Nicholson
 		portraits = {
 			army = {
-				small = "GFX_idea_Hansenn_ADV"
+				small = "gfx/interface/ideas/SIN/advisor_Harold_Nicholson.dds"
 			}
 		}
 		advisor = {
 			slot = political_advisor
-			idea_token = SIN_Robert_P_Hanssen_Advisor
+			idea_token = advisor_Harold_Nicholson
 			cost = 150
 			allowed = {
 				tag = SIN 
@@ -339,9 +339,6 @@ characters = {
 			}
 			available = {
 				has_intelligence_agency = yes
-				NOT = {
-					has_country_flag = Banned_Radicals
-				}
 			}
 			traits = {
 				head_of_intelligence 
@@ -2540,5 +2537,43 @@ characters = {
 		}
 	}
 
+	### SCIENTESTS ###
+	SIN_Noshir_Gowadia = {
+		name = SIN_Noshir_Gowadia
+		portraits = {
+			army = {
+				large = "gfx/leaders/SIN/Noshir_Gowadia.dds"
+				small = "gfx/interface/ideas/SIN/military_Noshir_Gowadia.dds"
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_resourceful scientist_trait_aircraft_specialist scientist_trait_bombs_expert scientist_trait_jet_expert }
+			skills = {
+				specialization_air = 3
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = theorist_Noshir_Gowadia
+			ledger = air
+			cost = 100
+			visible = {
+				original_tag = SIN
+				NOT = {
+					has_completed_focus = SIN_the_establishment_coup
+				}
+			}
+			available = {
+				NOT = {
+					has_completed_focus = SIN_the_establishment_coup
+				}
+			}
+			traits = { air_warfare_theorist }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
 
 }
