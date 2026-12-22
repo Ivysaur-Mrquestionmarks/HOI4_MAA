@@ -171,7 +171,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ZAP_war_start
+		id = ZAP_arm_volunteers
 		icon = GFX_goal_unknown
 		cost = 1
 		relative_position_id = ZAP_el_fuego_se_alza
@@ -183,6 +183,1503 @@ focus_tree = {
 		#allow_branch = {
 			#has_completed_focus = ZAP_el_fuego_se_alza
 		#}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_mobilization
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_arm_volunteers
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_arm_volunteers
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_motivate_the_people
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_arm_volunteers
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_arm_volunteers
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_the_peoples_war
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_mobilization
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_mobilization
+		}
+		prerequisite = {
+			focus = ZAP_motivate_the_people
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_allies
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_the_peoples_war
+		x = -8
+		y = 1
+		prerequisite = {
+			focus = ZAP_the_peoples_war
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_democracy
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_allies
+		x = -2
+		y = 1
+		prerequisite = {
+			focus = ZAP_allies
+		}
+		mutually_exclusive = {
+			focus = ZAP_alone
+			focus = ZAP_commies
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_garuntee_elections
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_democracy
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_democracy
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_mexican_civil_rights_act
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_garuntee_elections
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_garuntee_elections
+			focus = ZAP_liberate_the_peasants
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_land_reform
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_mexican_civil_rights_act
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_mexican_civil_rights_act
+		}
+		prerequisite = {
+			focus = ZAP_garuntee_elections
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_spirit_of_zapata
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_land_reform
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_land_reform
+			focus = ZAP_agrarian_collectivisation
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_peoples_democracy
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_spirit_of_zapata
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_spirit_of_zapata
+		}
+		prerequisite = {
+			focus = ZAP_land_reform
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_alone
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_allies
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_allies
+		}
+		mutually_exclusive = {
+			focus = ZAP_democracy
+			focus = ZAP_commies
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_liberate_the_peasants
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_alone
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_alone
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_agrarian_collectivisation
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_mexican_civil_rights_act
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_mexican_civil_rights_act
+		}
+		prerequisite = {
+			focus = ZAP_liberate_the_peasants
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_peoples_will
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_spirit_of_zapata
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_spirit_of_zapata
+		}
+		prerequisite = {
+			focus = ZAP_agrarian_collectivisation
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_commies
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_allies
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = ZAP_allies
+		}
+		mutually_exclusive = {
+			focus = ZAP_alone
+			focus = ZAP_democracy
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_establish_the_provisional_politburo
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_commies
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_commies
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_hold_the_coalition_together
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_establish_the_provisional_politburo
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_establish_the_provisional_politburo
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_leftist_unity
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_hold_the_coalition_together
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_hold_the_coalition_together
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_abolish_private_property
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_leftist_unity
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_leftist_unity
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_peoples_union
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_abolish_private_property
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_abolish_private_property
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_war
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_the_peoples_war
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_the_peoples_war
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_expand_the_peoples_militia
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_war
+		x = -3
+		y = 1
+		prerequisite = {
+			focus = ZAP_war
+		}
+		available = {
+			OR = {
+				has_completed_focus = ZAP_democracy
+				has_completed_focus = ZAP_alone
+			}
+		}
+		mutually_exclusive = {
+			focus = ZAP_establish_the_red_army_mexico
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_regional_training_centers
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_expand_the_peoples_militia
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_expand_the_peoples_militia
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_terrain_specialists
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_expand_the_peoples_militia
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_expand_the_peoples_militia
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_geurilla_training
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_regional_training_centers
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_regional_training_centers
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_masters_of_the_jungle
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_terrain_specialists
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_terrain_specialists
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_red_jaguars
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_geurilla_training
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_geurilla_training
+		}
+		prerequisite = {
+			focus = ZAP_masters_of_the_jungle
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_mayan_code_talkers
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_red_jaguars
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_red_jaguars
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_jungle_ghosts
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_red_jaguars
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_red_jaguars
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_bane_of_tyrants
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_mayan_code_talkers
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_mayan_code_talkers
+		}
+		prerequisite = {
+			focus = ZAP_jungle_ghosts
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_establish_the_red_army_mexico
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_war
+		x = 3
+		y = 1
+		prerequisite = {
+			focus = ZAP_war
+		}
+		available = {
+			has_completed_focus = ZAP_commies
+		}
+		mutually_exclusive = {
+			focus = ZAP_expand_the_peoples_militia
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_centralize_training
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_establish_the_red_army_mexico
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_establish_the_red_army_mexico
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_not_one_step_back
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_establish_the_red_army_mexico
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_establish_the_red_army_mexico
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_professional_army
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_centralize_training
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_centralize_training
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_ideological_loyalty
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_not_one_step_back
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_not_one_step_back
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_red_harpies
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_professional_army
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_professional_army
+		}
+		prerequisite = {
+			focus = ZAP_ideological_loyalty
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_RA_mayan_code_talkers
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_red_harpies
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_red_harpies
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_like_a_storm
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_red_harpies
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_red_harpies
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_red_storm
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_RA_mayan_code_talkers
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_RA_mayan_code_talkers
+		}
+		prerequisite = {
+			focus = ZAP_like_a_storm
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_emergency_mesures
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_war
+		x = 0
+		y = 2
+		prerequisite = {
+			focus = ZAP_expand_the_peoples_militia
+			focus = ZAP_establish_the_red_army_mexico
+		}
+		available = {
+			surrender_progress > 0.1
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_retreat_into_jungle
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_emergency_mesures
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_emergency_mesures
+		}
+		available = {
+			surrender_progress > 0.25
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_fight_like_cougars
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_retreat_into_jungle
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_retreat_into_jungle
+		}
+		available = {
+			surrender_progress > 0.5
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_fight_or_die
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_fight_like_cougars
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_fight_like_cougars
+		}
+		available = {
+			surrender_progress > 0.75
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_fight_to_the_death
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_fight_or_die
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_fight_or_die
+		}
+		available = {
+			surrender_progress > 0.9
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_industry
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_the_peoples_war
+		x = 12
+		y = 1
+		prerequisite = {
+			focus = ZAP_the_peoples_war
+		}
+		available = {
+			has_completed_focus = ZAP_allies
+		}
+		available = { 
+			has_completed_focus = ZAP_war
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_encourage_industrial_development
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_industry
+		x = -3
+		y = 1
+		prerequisite = {
+			focus = ZAP_industry
+		}
+		available = { 
+			OR = {	
+				has_completed_focus = ZAP_democracy
+				has_completed_focus = ZAP_alone
+			}
+		}
+		mutually_exclusive = {
+			focus = ZAP_plan_new_industry
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_encourage_civilian_industry_1
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_industrial_development
+		x = -2
+		y = 1
+		prerequisite = {
+			focus = ZAP_encourage_industrial_development
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_encourage_workers_collectives
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_civilian_industry_1
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_encourage_civilian_industry_1
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_encourage_civilian_industry_2
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_civilian_industry_1
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_encourage_civilian_industry_1
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_peoples_industry
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_workers_collectives
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_encourage_workers_collectives
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_encourage_civilian_industry_3
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_civilian_industry_2
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_encourage_civilian_industry_2
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_encourage_civilian_industry_4
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_civilian_industry_3
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_peoples_industry
+		}
+		prerequisite = {
+			focus = ZAP_encourage_civilian_industry_3
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_industry_for_the_people
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_civilian_industry_4
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_encourage_civilian_industry_4
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_encourage_military_industry_1
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_industrial_development
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = ZAP_encourage_industrial_development
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_establish_the_army_ordinence_dept
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_military_industry_1
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_encourage_military_industry_1
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_encourage_military_industry_2
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_military_industry_1
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_encourage_military_industry_1
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_industrial_mobilization
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_establish_the_army_ordinence_dept
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_establish_the_army_ordinence_dept
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_encourage_military_industry_3
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_military_industry_2
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_encourage_military_industry_2
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_encourage_military_industry_4
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_military_industry_3
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_industrial_mobilization
+		}
+		prerequisite = {
+			focus = ZAP_encourage_military_industry_3
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_peoples_military_industry
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_encourage_military_industry_4
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_encourage_military_industry_4
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_plan_new_industry
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_industry
+		x = 3
+		y = 1
+		prerequisite = {
+			focus = ZAP_industry
+		}
+		available = {
+			has_completed_focus = ZAP_commies
+		}
+		mutually_exclusive = {
+			focus = ZAP_encourage_industrial_development
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_peten_industrial_plan
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_plan_new_industry
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_plan_new_industry
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_chiapas_industrial_plan
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_peten_industrial_plan
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_peten_industrial_plan
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_tabasco_industrial_plan
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_peten_industrial_plan
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_peten_industrial_plan
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_increase_production_efficentcy
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_chiapas_industrial_plan
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_chiapas_industrial_plan
+		}
+		prerequisite = {
+			focus = ZAP_tabasco_industrial_plan
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_industrial_plan_1
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_increase_production_efficentcy
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_increase_production_efficentcy
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_industrial_plan_2
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_increase_production_efficentcy
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_increase_production_efficentcy
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_establish_the_office_of_industrial_planning
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_industrial_plan_1
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_industrial_plan_1
+			focus = ZAP_industrial_plan_2
+		}
+		completion_reward = {
+			
+		}
+	}
+	# Post War Tree
+	focus = {
+		id = ZAP_victory_of_the_revolution
+		icon = GFX_goal_unknown
+		cost = 1
+		x = 10
+		y = 20
+		prerequisite = {
+			focus = ZAP_peoples_democracy
+			focus = ZAP_peoples_will
+			focus = ZAP_peoples_union
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_crush_reactionaries
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_victory_of_the_revolution
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_victory_of_the_revolution
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_win_hearts_and_minds
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_victory_of_the_revolution
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_victory_of_the_revolution
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_restore_order
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_crush_reactionaries
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_crush_reactionaries
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_liberate_the_mexican_worker
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_win_hearts_and_minds
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_win_hearts_and_minds
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_the_peoples_mexico
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_restore_order
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_restore_order
+		}
+		prerequisite = {
+			focus = ZAP_liberate_the_mexican_worker
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_hold_elections
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_the_peoples_mexico
+		x = -10
+		y = 1
+		prerequisite = {
+			focus = ZAP_the_peoples_mexico
+		}
+		available = {
+			has_completed_focus = ZAP_peoples_democracy
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_party_of_liberty_and_democracy_victory
+		icon = GFX_goal_unknown
+		cost = 0
+		relative_position_id = ZAP_hold_elections
+		x = -3
+		y = 1
+		prerequisite = {
+			focus = ZAP_hold_elections
+		}
+		mutually_exclusive = {
+			focus = ZAP_pps_victory
+			focus = ZAP_zapatist_party_victory
+			focus = ZAP_labor_party_victory
+		}
+		#available = {
+			#has_country_flag = 
+		#}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_pps_victory
+		icon = GFX_goal_unknown
+		cost = 0
+		relative_position_id = ZAP_hold_elections
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_hold_elections
+		}
+		mutually_exclusive = {
+			focus = ZAP_party_of_liberty_and_democracy_victory
+			focus = ZAP_zapatist_party_victory
+			focus = ZAP_labor_party_victory
+		}
+		#available = {
+			#has_country_flag = 
+		#}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_zapatist_party_victory
+		icon = GFX_goal_unknown
+		cost = 0
+		relative_position_id = ZAP_hold_elections
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_hold_elections
+		}
+		mutually_exclusive = {
+			focus = ZAP_party_of_liberty_and_democracy_victory
+			focus = ZAP_pps_victory
+			focus = ZAP_labor_party_victory
+		}
+		#available = {
+			#has_country_flag = 
+		#}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_labor_party_victory
+		icon = GFX_goal_unknown
+		cost = 0
+		relative_position_id = ZAP_hold_elections
+		x = 3
+		y = 1
+		prerequisite = {
+			focus = ZAP_hold_elections
+		}
+		mutually_exclusive = {
+			focus = ZAP_party_of_liberty_and_democracy_victory
+			focus = ZAP_pps_victory
+			focus = ZAP_zapatist_party_victory
+		}
+		#available = {
+			#has_country_flag = 
+		#}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_formalize_the_government
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_the_peoples_mexico
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_the_peoples_mexico
+		}
+		available = {
+			has_completed_focus = ZAP_peoples_will
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_organize_elections
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_formalize_the_government
+		x = -2
+		y = 1
+		prerequisite = {
+			focus = ZAP_formalize_the_government
+		}
+		mutually_exclusive = {
+			focus = ZAP_establish_anarchist_state
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_establish_anarchist_state
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_formalize_the_government
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = ZAP_formalize_the_government
+		}
+		mutually_exclusive = {
+			focus = ZAP_organize_elections
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_creation_of_the_mexican_politburo
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_the_peoples_mexico
+		x = 10
+		y = 1
+		prerequisite = {
+			focus = ZAP_the_peoples_mexico
+		}
+		available = {
+			has_completed_focus = ZAP_peoples_will
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_hold_elections_to_the_politburo
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_creation_of_the_mexican_politburo
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_creation_of_the_mexican_politburo
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_zapatist_victory
+		icon = GFX_goal_unknown
+		cost = 0
+		relative_position_id = ZAP_hold_elections_to_the_politburo
+		x = -2
+		y = 1
+		prerequisite = {
+			focus = ZAP_hold_elections_to_the_politburo
+		}
+		mutually_exclusive = {
+			focus = ZAP_mts_victory
+			focus = ZAP_pdelosc_victory
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_mts_victory
+		icon = GFX_goal_unknown
+		cost = 0
+		relative_position_id = ZAP_hold_elections_to_the_politburo
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_hold_elections_to_the_politburo
+		}
+		mutually_exclusive = {
+			focus = ZAP_zapatist_victory
+			focus = ZAP_pdelosc_victory
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_pdelosc_victory
+		icon = GFX_goal_unknown
+		cost = 0
+		relative_position_id = ZAP_hold_elections_to_the_politburo
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = ZAP_hold_elections_to_the_politburo
+		}
+		mutually_exclusive = {
+			focus = ZAP_zapatist_victory
+			focus = ZAP_mts_victory
+		}
 		completion_reward = {
 			
 		}
