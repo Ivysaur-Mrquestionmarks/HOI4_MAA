@@ -1336,7 +1336,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		cost = 1
 		relative_position_id = ZAP_the_peoples_mexico
-		x = -10
+		x = -12
 		y = 1
 		prerequisite = {
 			focus = ZAP_the_peoples_mexico
@@ -1353,7 +1353,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		cost = 0
 		relative_position_id = ZAP_hold_elections
-		x = -3
+		x = -8
 		y = 1
 		prerequisite = {
 			focus = ZAP_hold_elections
@@ -1366,6 +1366,863 @@ focus_tree = {
 		#available = {
 			#has_country_flag = 
 		#}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_pld_negotiate_coalition
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_party_of_liberty_and_democracy_victory
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_party_of_liberty_and_democracy_victory
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_conservative_coalition
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_pld_negotiate_coalition
+		x = -2
+		y = 1
+		prerequisite = {
+			focus = ZAP_pld_negotiate_coalition
+		}
+		mutually_exclusive = {
+			focus = ZAP_pld_zapatist_coalition
+			focus = ZAP_leftist_coalition
+			focus = ZAP_labor_coalition
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_economic_deregulation
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_conservative_coalition
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_conservative_coalition
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_compensate_former_landlords
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_conservative_coalition
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_conservative_coalition
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_privatize_state_owned_property
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_economic_deregulation
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_economic_deregulation
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_invite_foreign_capital
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_compensate_former_landlords
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_compensate_former_landlords
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_devolve_power_to_the_states
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_privatize_state_owned_property
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_privatize_state_owned_property
+		}
+		prerequisite = {
+			focus = ZAP_invite_foreign_capital
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_reestablish_international_relations
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_devolve_power_to_the_states
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_devolve_power_to_the_states
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_european_investment
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_reestablish_international_relations
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_reestablish_international_relations
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_chinese_investment
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_reestablish_international_relations
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_reestablish_international_relations
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_land_of_commerce
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_european_investment
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_european_investment
+		}
+		prerequisite = {
+			focus = ZAP_chinese_investment
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_amend_the_constitution
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_land_of_commerce
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_land_of_commerce
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_success
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_amend_the_constitution
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_amend_the_constitution
+		}
+		mutually_exclusive = {
+			focus = ZAP_failiure
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_merge_the_parties
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_success
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_success
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_failiure
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_amend_the_constitution
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_amend_the_constitution
+		}
+		mutually_exclusive = {
+			focus = ZAP_success
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_vote_of_no_confidence
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_failiure
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_failiure
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_pld_zapatist_coalition
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_pld_negotiate_coalition
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = ZAP_pld_negotiate_coalition
+			focus = ZAP_zap_negotiate_coalition
+		}
+		mutually_exclusive = {
+			focus = ZAP_conservative_coalition
+			focus = ZAP_leftist_coalition
+			focus = ZAP_labor_coalition
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_devolve_power
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_pld_zapatist_coalition
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_pld_zapatist_coalition
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_turn_state_owned_collectives_into_private_workers_cooperatives
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_devolve_power
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_devolve_power
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_phaze_out_public_subsidies
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_devolve_power
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_devolve_power
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_slash_enviromental_regulation
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_phaze_out_public_subsidies
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_invite_foreign_capital
+			focus = ZAP_phaze_out_public_subsidies
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_legalize_private_militias
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_slash_enviromental_regulation
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_slash_enviromental_regulation
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_prioritize_agrarian_economy
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_phaze_out_public_subsidies
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_phaze_out_public_subsidies
+		}
+		prerequisite = {
+			focus = ZAP_turn_state_owned_collectives_into_private_workers_cooperatives
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_promote_deurbanization
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_prioritize_agrarian_economy
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_prioritize_agrarian_economy
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_abolish_rural_taxes
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_promote_deurbanization
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_promote_deurbanization
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_ban_agricultral_imports
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_promote_deurbanization
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_promote_deurbanization
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_ban_skyscrapers
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_abolish_rural_taxes
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_abolish_rural_taxes
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_establish_autarky
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_ban_agricultral_imports
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_ban_agricultral_imports
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_agarian_paradise
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_ban_skyscrapers
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_ban_skyscrapers
+		}
+		prerequisite = {
+			focus = ZAP_establish_autarky
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_zapatist_party_victory
+		icon = GFX_goal_unknown
+		cost = 0
+		relative_position_id = ZAP_hold_elections
+		x = -4
+		y = 1
+		prerequisite = {
+			focus = ZAP_hold_elections
+		}
+		mutually_exclusive = {
+			focus = ZAP_party_of_liberty_and_democracy_victory
+			focus = ZAP_pps_victory
+			focus = ZAP_labor_party_victory
+		}
+		#available = {
+			#has_country_flag = 
+		#}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_zap_negotiate_coalition
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_zapatist_party_victory
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_zapatist_party_victory
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_leftist_coalition
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_pps_negotiate_coalition
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_zap_negotiate_coalition
+			focus = ZAP_pps_negotiate_coalition
+			focus = ZAP_labor_negotiate_coalition
+		}
+		mutually_exclusive = {
+			focus = ZAP_conservative_coalition
+			focus = ZAP_pld_zapatist_coalition
+			focus = ZAP_labor_coalition
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_prime_minister_debate
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_leftist_coalition
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_leftist_coalition
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_open_debate
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_prime_minister_debate
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_prime_minister_debate
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_governmental_centralization_policy
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_open_debate
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_open_debate
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_decentalized_state
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_governmental_centralization_policy
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_governmental_centralization_policy
+		}
+		mutually_exclusive = {
+			focus = ZAP_centralized_state
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_empower_federal_states
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_decentalized_state
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_decentalized_state
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_centralized_state
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_governmental_centralization_policy
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_governmental_centralization_policy
+		}
+		mutually_exclusive = {
+			focus = ZAP_decentalized_state
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_abolish_the_federal_system
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_centralized_state
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_centralized_state
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_draft_government_agenda
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_empower_federal_states
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_empower_federal_states
+			focus = ZAP_abolish_the_federal_system
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_agricultral_policy
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_draft_government_agenda
+		x = -6
+		y = 1
+		prerequisite = {
+			focus = ZAP_draft_government_agenda
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_zapatist_agricultral_agenda
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_agricultral_policy
+		x = -2
+		y = 1
+		prerequisite = {
+			focus = ZAP_agricultral_policy
+		}
+		mutually_exclusive = {
+			focus = ZAP_pps_labor_agricultral_policy
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_private_collectives
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_zapatist_agricultral_agenda
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_zapatist_agricultral_agenda
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_equitable_distribution_of_resources
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_zapatist_agricultral_agenda
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_zapatist_agricultral_agenda
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_fund_farmer_cooperative_development
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_private_collectives
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_private_collectives
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_redistribute_land_to_minorities
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_equitable_distribution_of_resources
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_equitable_distribution_of_resources
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_protect_domestic_agricultral_industry
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_fund_farmer_cooperative_development
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_fund_farmer_cooperative_development
+		}
+		prerequisite = {
+			focus = ZAP_redistribute_land_to_minorities
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_pps_labor_agricultral_policy
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_agricultral_policy
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = ZAP_agricultral_policy
+		}
+		mutually_exclusive = {
+			focus = ZAP_zapatist_agricultral_agenda
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_public_service_policy
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_draft_government_agenda
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_draft_government_agenda
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		mutually_exclusive = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		mutually_exclusive = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_urban_policy
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_draft_government_agenda
+		x = 3
+		y = 1
+		prerequisite = {
+			focus = ZAP_draft_government_agenda
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		mutually_exclusive = {
+			focus = ZAP_
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_
+		}
+		mutually_exclusive = {
+			focus = ZAP_
+		}
 		completion_reward = {
 			
 		}
@@ -1389,7 +2246,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		cost = 0
 		relative_position_id = ZAP_hold_elections
-		x = -1
+		x = 4
 		y = 1
 		prerequisite = {
 			focus = ZAP_hold_elections
@@ -1407,37 +2264,35 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ZAP_
+		id = ZAP_pps_negotiate_coalition
 		icon = GFX_goal_unknown
 		cost = 1
-		relative_position_id = ZAP_
+		relative_position_id = ZAP_pps_victory
 		x = 0
 		y = 1
 		prerequisite = {
-			focus = ZAP_
+			focus = ZAP_pps_victory
 		}
 		completion_reward = {
 			
 		}
 	}
 	focus = {
-		id = ZAP_zapatist_party_victory
+		id = ZAP_labor_coalition
 		icon = GFX_goal_unknown
-		cost = 0
-		relative_position_id = ZAP_hold_elections
-		x = 1
+		cost = 1
+		relative_position_id = ZAP_pps_negotiate_coalition
+		x = 3
 		y = 1
 		prerequisite = {
-			focus = ZAP_hold_elections
+			focus = ZAP_pps_negotiate_coalition
+			focus = ZAP_labor_negotiate_coalition
 		}
 		mutually_exclusive = {
-			focus = ZAP_party_of_liberty_and_democracy_victory
-			focus = ZAP_pps_victory
-			focus = ZAP_labor_party_victory
+			focus = ZAP_conservative_coalition
+			focus = ZAP_leftist_coalition
+			focus = ZAP_pld_zapatist_coalition
 		}
-		#available = {
-			#has_country_flag = 
-		#}
 		completion_reward = {
 			
 		}
@@ -1461,7 +2316,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		cost = 0
 		relative_position_id = ZAP_hold_elections
-		x = 3
+		x = 8
 		y = 1
 		prerequisite = {
 			focus = ZAP_hold_elections
@@ -1474,6 +2329,20 @@ focus_tree = {
 		#available = {
 			#has_country_flag = 
 		#}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_labor_negotiate_coalition
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_labor_party_victory
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_labor_party_victory
+		}
 		completion_reward = {
 			
 		}
