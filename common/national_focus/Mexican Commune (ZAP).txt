@@ -11,6 +11,7 @@ focus_tree = {
 			#tag = ZAP
 		}
 	}
+	continuous_focus_position = { x = 1000 y = 1000	}
 	focus = {
 		id = ZAP_state_of_the_revolution
 		icon = GFX_goal_unknown
@@ -1847,7 +1848,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		cost = 1
 		relative_position_id = ZAP_pps_negotiate_coalition
-		x = -1
+		x = 0
 		y = 1
 		prerequisite = {
 			focus = ZAP_zap_negotiate_coalition
@@ -1987,7 +1988,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		cost = 1
 		relative_position_id = ZAP_draft_government_agenda
-		x = -6
+		x = -8
 		y = 1
 		prerequisite = {
 			focus = ZAP_draft_government_agenda
@@ -2104,14 +2105,73 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ZAP_
+		id = ZAP_establish_production_quotas
 		icon = GFX_goal_unknown
 		cost = 1
-		relative_position_id = ZAP_
+		relative_position_id = ZAP_pps_labor_agricultral_policy
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = ZAP_pps_labor_agricultral_policy
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_expand_regulation
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_pps_labor_agricultral_policy
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_pps_labor_agricultral_policy
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_rural_collectivisation
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_establish_production_quotas
 		x = 0
 		y = 1
 		prerequisite = {
-			focus = ZAP_
+			focus = ZAP_establish_production_quotas
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_give_farmers_same_workplace_protections_as_urban_workers
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_expand_regulation
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_expand_regulation
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_food_for_everyone
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_rural_collectivisation
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = ZAP_rural_collectivisation
+		}
+		prerequisite = {
+			focus = ZAP_give_farmers_same_workplace_protections_as_urban_workers
 		}
 		completion_reward = {
 			
@@ -2132,34 +2192,119 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ZAP_
+		id = ZAP_limited_public_services
 		icon = GFX_goal_unknown
 		cost = 1
-		relative_position_id = ZAP_
-		x = 0
+		relative_position_id = ZAP_public_service_policy
+		x = -2
 		y = 1
 		prerequisite = {
-			focus = ZAP_
+			focus = ZAP_public_service_policy
 		}
 		mutually_exclusive = {
-			focus = ZAP_
+			focus = ZAP_expansive_public_services
 		}
 		completion_reward = {
 			
 		}
 	}
 	focus = {
-		id = ZAP_
+		id = ZAP_denationalize_infrastructure
 		icon = GFX_goal_unknown
 		cost = 1
-		relative_position_id = ZAP_
+		relative_position_id = ZAP_limited_public_services
 		x = 0
 		y = 1
 		prerequisite = {
-			focus = ZAP_
+			focus = ZAP_limited_public_services
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_phase_out_public_subsidy
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_denationalize_infrastructure
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_denationalize_infrastructure
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_decentralize_services
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_phase_out_public_subsidy
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_phase_out_public_subsidy
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_establish_the_office_of_worker_protection
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_public_service_policy
+		x = 0
+		y = 2
+		prerequisite = {
+			focus = ZAP_limited_public_services
+			focus = ZAP_expansive_public_services
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_establish_office_of_consumer_regulation
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_establish_the_office_of_worker_protection
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_establish_the_office_of_worker_protection
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_estabish_the_office_of_labor_regulation
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_establish_office_of_consumer_regulation
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = ZAP_establish_office_of_consumer_regulation
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ZAP_expansive_public_services
+		icon = GFX_goal_unknown
+		cost = 1
+		relative_position_id = ZAP_public_service_policy
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = ZAP_public_service_policy
 		}
 		mutually_exclusive = {
-			focus = ZAP_
+			focus = ZAP_limited_public_services
 		}
 		completion_reward = {
 			
